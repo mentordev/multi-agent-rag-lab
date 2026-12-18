@@ -91,6 +91,7 @@ Phase 2 profiles also read `.csv`, `.json`, `.html`, `.pptx`, and `.xlsx` files,
 ## Requirements
 
 - Python 3.14.x (3.14.11 tested)
+<<<<<<< HEAD
 - `OPENAI_API_KEY` for OpenAI profiles, and/or `FREELLMAPI_API_KEY` for the FreeLLMAPI profile — set in `.env` (see below)
 - See `PROJECT.md` Section 3 for cross-platform (Windows/Linux/macOS) support details
 
@@ -104,6 +105,11 @@ Phase 2 profiles also read `.csv`, `.json`, `.html`, `.pptx`, and `.xlsx` files,
 - Throwaway probe/check scripts must read keys from env/`.env` and be deleted after use — do not leave scratch scripts at the repo root.
 - If a real key is ever written into a file: revoke/rotate it in the provider dashboard immediately, delete the file, and issue a new key into `.env` only. Deleting the file alone does not un-leak the key.
 
+=======
+- `OPENAI_API_KEY` environment variable set (or in `.env`)
+- See `PROJECT.md` Section 3 for cross-platform (Windows/Linux/macOS) support details
+
+>>>>>>> 7296a7a68fc2f6a4f02ebd58f039809bb7c331b3
 ## Development
 
 See `PROJECT.md` for the complete specification, including:
