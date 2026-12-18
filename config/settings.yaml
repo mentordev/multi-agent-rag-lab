@@ -1,0 +1,20 @@
+# Shared defaults for all profiles
+# Profiles override only what they need; the rest resolves from here.
+
+package_index: https://pypi.org/simple
+
+documents:
+  path: documents
+  recursive: true
+  types:
+    - .pdf
+    - .txt
+    - .md
+    - .docx
+
+chunking:
+  chunk_size: 800
+  chunk_overlap: 120
+
+storage:
+  root: storage

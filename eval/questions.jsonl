@@ -1,0 +1,2 @@
+{"question": "What is retrieval-augmented generation?", "expected_source": "sample.txt"}
+{"question": "Which vector store does the default profile use?", "expected_source": "sample.md"}

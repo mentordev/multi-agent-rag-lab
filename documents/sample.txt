@@ -1,0 +1,16 @@
+Retrieval-augmented generation (RAG) is a technique that combines a
+retriever over external documents with a language model. At query time
+the retriever finds the most relevant document chunks and passes them
+to the model as context, so answers are grounded in the documents
+instead of only in the model's training data.
+
+This sample is the default document for the first run of the lab.
+The lab compares two profiles on the same documents: one uses the
+LangChain retriever and the other uses the LlamaIndex retriever. Both
+profiles use OpenAI embeddings and the Chroma vector store, and each
+profile runs in its own isolated virtual environment.
+
+Documents are split into chunks before embedding. Chunk size and
+chunk overlap come from the profile configuration. Re-running ingest
+without changes processes no files; modifying one file re-processes
+only that file.

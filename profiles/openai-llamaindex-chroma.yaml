@@ -1,0 +1,41 @@
+name: openai-llamaindex-chroma
+description: Alternative profile - OpenAI embeddings, LlamaIndex retriever, Chroma vector store, plain Python orchestrator
+platforms:
+- windows
+- linux
+- macos
+documents:
+  path: documents
+  recursive: true
+  types:
+  - .pdf
+  - .txt
+  - .md
+  - .docx
+chunking:
+  chunk_size: 800
+  chunk_overlap: 120
+storage:
+  root: storage
+requires:
+  python: '3.14'
+  docker: false
+  env:
+  - OPENAI_API_KEY
+components:
+  embedder: openai
+  llm: openai
+  vector_store: chroma
+  retriever: llamaindex
+  orchestrator: plain_python
+install:
+  pip:
+  - openai==3.73.0
+  - chromadb==1.5.9
+  - llama-index==0.14.26
+  - llama-index-vector-stores-chroma==0.7.0
+  - llama-index-embeddings-openai==0.8.0
+  - llama-index-llms-openai==0.9.1
+  - pypdf==7.4.1
+  - python-docx==1.2.0
+  - python-dotenv==1.2.4

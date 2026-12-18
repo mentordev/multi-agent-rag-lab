@@ -1,0 +1,63 @@
+{
+  "profile": "freellmapi-langchain-chroma",
+  "chunk_size": 800,
+  "chunk_overlap": 120,
+  "generated_at": "2026-12-18T10:46:43.982407+00:00",
+  "cost_estimate": {
+    "paid": false,
+    "llm_provider": "freellmapi",
+    "llm_model": "auto",
+    "embedder_provider": "freellmapi",
+    "embedder_model": "auto",
+    "estimated_input_tokens": 3063,
+    "estimated_output_tokens": 1200,
+    "estimated_cost_usd": 0.0
+  },
+  "metrics": {
+    "questions": 2,
+    "hit_rate": 1.0,
+    "correctness_rate": null,
+    "avg_latency_ms": 3303.86,
+    "errors": 0,
+    "ingestion_failures": 0
+  },
+  "ingest": {
+    "loaded": 5,
+    "processed": 5,
+    "unchanged": 0,
+    "deleted": 0,
+    "skipped": [],
+    "failed": [],
+    "chunks": 7
+  },
+  "questions": [
+    {
+      "question": "What is retrieval-augmented generation?",
+      "expected_source": "sample.txt",
+      "hit": true,
+      "correct": null,
+      "latency_ms": 2928.79,
+      "sources": [
+        "sample.pdf",
+        "sample.txt",
+        "sample.txt",
+        "sample.md"
+      ],
+      "answer": "Retrieval\u2011augmented generation (RAG) is a technique that pairs a retriever with a language model. At query time the retriever searches external documents, selects the most relevant chunks, and supplies those chunks as context to the language model, enabling the model to generate answers that are grounded in the retrieved documents rather than relying solely on its pretrained knowledge."
+    },
+    {
+      "question": "Which vector store does the default profile use?",
+      "expected_source": "sample.md",
+      "hit": true,
+      "correct": null,
+      "latency_ms": 3678.92,
+      "sources": [
+        "sample.md",
+        "sample.pdf",
+        "sample.txt",
+        "sample.docx"
+      ],
+      "answer": "Chroma"
+    }
+  ]
+}

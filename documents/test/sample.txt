@@ -1,0 +1,2 @@
+This is a sample text document for testing the RAG lab system.
+It contains multiple sentences that will be loaded and processed.

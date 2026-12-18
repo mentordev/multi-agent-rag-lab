@@ -1,0 +1,13 @@
+{
+  "chunking": {
+    "chunk_overlap": 120,
+    "chunk_size": 800
+  },
+  "files": {
+    "sample.docx": "771f29e921f911c8f0094db96525327ec9d4f0dd63e3c41dcc8dc1d280012154",
+    "sample.md": "0a2704cd7a8a9c2242153b6417bb7be908aa3337a7434ca1e38d8372033a9850",
+    "sample.pdf": "86466b65544543d38322e56344c1d5ba530753f54dbef096e82b95c5f390551e",
+    "sample.txt": "3d067db842113cc32f13e76227ed7129aa05539c4bb644401e3eeb4dcba7aab0",
+    "test/sample.txt": "f4fe7577101cb62a229b598f0988db8fabf7d759cd4fea204b0325b91d242bf5"
+  }
+}
