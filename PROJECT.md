@@ -421,12 +421,9 @@ A PDF with no text layer returns empty text from `pypdf`. The reader reports it 
 
 - API keys live in `.env` in the project root. Commit only `.env.example`.
 - `.env`, `.venvs/`, and `storage/` must be listed in `.gitignore` before the first commit.
-<<<<<<< HEAD
 - Keys are fetched only from environment variables populated by the project `.env` file (loaded via `python-dotenv` where applicable). No code file, script, test, or doc may contain a literal API key or a hard-coded fallback key. Tests use clearly fake dummy values only (for example `sk-test`).
 - Throwaway probe/check scripts must read keys from env/`.env` the same way and be deleted after use. Do not leave scratch scripts at the repository root.
 - If a real key is ever written into a file, treat it as compromised: revoke/rotate it in the provider dashboard, delete the file, and issue a new key into `.env` only.
-=======
->>>>>>> 7296a7a68fc2f6a4f02ebd58f039809bb7c331b3
 - Checks report whether a key is present. They never print key values.
 - Hosted calls cost money. `evaluate` shows an estimate and caps the number of questions per run.
 - Documents may contain confidential data. The ingest report and logs must not print document content, only file names and counts.
@@ -589,10 +586,7 @@ These items come after Phase 6 unless the scope changes:
 
 - Before writing code that uses LangChain, LlamaIndex, Haystack, CrewAI, LangGraph, or any document parser, check the current documentation for import paths and class names. These libraries change often.
 - Package versions are set only by labctl generate. Do not write, edit, or hand-pin versions in any profile's install.pip list.
-<<<<<<< HEAD
 - Never hard-code API keys in code, scripts, tests, or docs. Fetch keys only from environment variables populated by `.env`; tests use fake dummy values only. Delete throwaway probe scripts after use.
-=======
->>>>>>> 7296a7a68fc2f6a4f02ebd58f039809bb7c331b3
 - A profile with no generated pins is incomplete. Run labctl generate <profile> before labctl install <profile>.
 - The Python minor version must be 3.14. Patch versions within 3.14 are accepted.
 - Keep each adapter and reader small and implement only the interface it serves.
@@ -615,9 +609,5 @@ These items come after Phase 6 unless the scope changes:
 - `labctl generate`, `check`, `install`, `ingest`, and `run` work for every profile added in that phase on each supported OS, with Python 3.14.x verified before any venv creation.
 - Every new reader has a test that covers a normal file, an empty or unreadable file, and an unsupported file.
 - Lock files exist for every profile on every OS it claims to support. When the Python minor version changes, each lock file is replaced as described in Section 4.7.
-<<<<<<< HEAD
 - No API keys, secrets, document contents, or generated storage appear in the repository or in logs.
 - No literal API key appears in any code, script, test, or doc file (verified by `tests/test_no_hardcoded_secrets.py`); keys are read only from environment variables populated by `.env`.
-=======
-- No API keys, secrets, document contents, or generated storage appear in the repository or in logs.
->>>>>>> 7296a7a68fc2f6a4f02ebd58f039809bb7c331b3
